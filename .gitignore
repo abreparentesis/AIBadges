@@ -31,3 +31,10 @@ docs/plans/
 docs/2026-06-05-brainstorm-context.md
 PRODUCT.md
 interviews/
+
+# Beads / Dolt files (added by bd init)
+.dolt/
+*.db
+.beads-credential-key
+.beads/proxieddb/
+*.gate.lock*

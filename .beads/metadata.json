@@ -1,0 +1,7 @@
+{
+  "database": "dolt",
+  "backend": "dolt",
+  "dolt_mode": "embedded",
+  "dolt_database": "AIBadges",
+  "project_id": "5581d75a-49af-416e-a832-58bc9a9da413"
+}
